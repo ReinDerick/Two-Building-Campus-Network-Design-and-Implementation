@@ -126,7 +126,3 @@ The following table contains the planned IP addressing assignments for the campu
 ## 7. Phase 1 Status
 
 **Status: Completed**
-
-The initial network planning and design have been completed, including the device inventory, VLAN plan, gateway assignments, and IP addressing table.
-
-**Next Phase:** Phase 2 - Physical Deployment and Basic Configuration.
