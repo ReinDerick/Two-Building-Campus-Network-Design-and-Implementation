@@ -1,4 +1,4 @@
-# Phase 2 – Physical Deployment 
+# Phase 2 – Physical Deployment and Cable Ports Management 
 
 ## 1. Overview
 
