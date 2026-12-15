@@ -1,0 +1,36 @@
+•Ports Connection
+
+•ISP router(G0/1) to Edge Router(G0/0)
+•Edge Router(G0/1) to Layer 3 Switch(G0/1)
+
+•Layer 3 switch(fa0/1) to Bldg A switch(fa0/2)
+•Layer 3 switch(fa0/2) to Bldg B switch(fa0/2)
+•Layer 3 switch(fa0/3) to Server Access Switch switch(fa0/2)
+
+•Server Access Switch(fa0/24) to Campus Server(fa0)
+
+•Building A:
+
+-Bldg A Switch(fa0/20) to Printer0(fa0)
+-Bldg A Switch(fa0/19) to Guest Network(port0)
+
+•Administrator:
+-Bldg A Switch(fa0/24) to PC0(fa0)
+-Bldg A Switch(fa0/23) to PC1(fa0)
+
+•HR:
+-Bldg A Switch(fa0/22) to PC2(fa0)
+-Bldg A Switch(fa0/21) to PC3(fa0)
+
+•Building B:
+
+-Bldg B Switch(fa0/20) to Printer1(fa0)
+-Bldg B Switch(fa0/19) to Guest Network(port0)
+
+•IT:
+-Bldg B Switch(fa0/24) to PC4(fa0)
+-Bldg B Switch(fa0/23) to PC5(fa0)
+
+•Operation:
+-Bldg B Switch(fa0/22) to PC6(fa0)
+-Bldg B Switch(fa0/21) to PC7(fa0)
