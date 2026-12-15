@@ -1,4 +1,4 @@
-# Phase 2 – Physical Deployment and Basic Configuration
+# Phase 2 – Physical Deployment 
 
 ## 1. Overview
 
@@ -74,14 +74,3 @@ Copper Straight-Through cables were used for all planned Ethernet connections.
 - Physical topology organization.
 - Connection and interface planning.
 - Physical cabling between network devices.
-
-**Pending:**
-- Basic device configuration.
-- Physical connectivity and interface verification.
-- Final project saving and topology documentation.
-
-## 6. Next Steps
-
-- Task 2.5 – Basic Device Settings.
-- Task 2.6 – Verify Physical Connectivity and Interface Status.
-- Task 2.7 – Save Packet Tracer Project and Document Topology.
